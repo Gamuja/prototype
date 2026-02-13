@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DM Quick Test</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone">
+      <header class="chat-header">
+        <button class="icon-btn" aria-label="뒤로">‹</button>
+        <div>
+          <strong>김세아</strong>
+          <p id="relation-text">관계: 호감 (60%)</p>
+        </div>
+        <div class="right-icons">⌕ ☰</div>
+      </header>
+
+      <div class="gauge-line"><div id="gauge-fill" class="gauge-fill"></div></div>
+
+      <section id="chat-log" class="chat-log" aria-live="polite"></section>
+
+      <form id="chat-form" class="chat-input">
+        <button type="button" class="plus">＋</button>
+        <input id="chat-text" type="text" placeholder="메시지 입력" required />
+        <button type="submit" class="send">➤</button>
+      </form>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
